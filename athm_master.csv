@@ -861,9 +861,9 @@ Diverse human powered vehicles,Unpowered scooters,12 27,Unpowered scooters,Exclu
 Changing body position,"Carrying chairs, carrying harnesses and carrying baskets",12 31,"Carrying chairs, carrying harnesses and carrying baskets",Exclusion
 Preparing food and drink,Assistive products for cooking and frying,15 03,Assistive products for cooking and frying,Exclusion
 Preparing food and drink,Cooking units,15 03,Cooking units,Exclusion
-Preparing food and drink,Air fryer,15 03,Air fryer,Exclusion
-Preparing food and drink,Air-fryer,15 03,Air-fryer,Exclusion
 Preparing food and drink,Refrigerators and freezers,15 03,Refrigerators and freezers,Exclusion
+Preparing food and drink,Cooking units,15 03,Air fryer,Exclusion
+Preparing food and drink,Cooking units,15 03,Air-fryer,Exclusion
 Dishwashing,Dishwashers,15 06,Dishwashers,Exclusion
 Housecleaning,Dispensers for kitchen roll,15 12,Dispensers for kitchen roll,Exclusion
 Housecleaning,Floor polishers,15 12,Floor polishers,Exclusion
