@@ -719,16 +719,17 @@ Assistance dog maintenance,"Essential assistance dog maintenance costs (vaccinat
 Assistance dog maintenance,"Essential assistance dog maintenance costs (vaccinations, deworming, flea treatments, grooming, dog food, vet bills)",N/A,assistance dog,keep
 Assistance dog maintenance,"Essential assistance dog maintenance costs (vaccinations, deworming, flea treatments, grooming, dog food, vet bills)",N/A,guide dog,keep
 Assistance dog maintenance,"Essential assistance dog maintenance costs (vaccinations, deworming, flea treatments, grooming, dog food, vet bills)",N/A,service dog,keep
-Stimulators for treatment on cellular and tissue level,Revitive,N/A,Revitive,Exclusion
-Stimulators for treatment on cellular and tissue level,TENS,N/A,TENS,Exclusion
-Stimulators for treatment on cellular and tissue level,TENS machine,N/A,TENS machine,Exclusion
-Stimulators for treatment on cellular and tissue level,TENS unit,N/A,TENS unit,Exclusion
-Stimulators for treatment on cellular and tissue level,circulation booster,N/A,circulation booster,Exclusion
-Stimulators for treatment on cellular and tissue level,NMES,N/A,NMES,Exclusion
-Stimulators for treatment on cellular and tissue level,EMS,N/A,EMS,Exclusion
+Stimulators for treatment on cellular and tissue level,Muscle stimulators not used as orthoses,N/A,Revitive,Exclusion
+Stimulators for treatment on cellular and tissue level,Muscle stimulators not used as orthoses,N/A,TENS,Exclusion
+Stimulators for treatment on cellular and tissue level,Muscle stimulators not used as orthoses,N/A,TENS machine,Exclusion
+Stimulators for treatment on cellular and tissue level,Muscle stimulators not used as orthoses,N/A,TENS unit,Exclusion
+Stimulators for treatment on cellular and tissue level,Muscle stimulators not used as orthoses,N/A,circulation booster,Exclusion
+Stimulators for treatment on cellular and tissue level,Muscle stimulators not used as orthoses,N/A,NMES,Exclusion
+Stimulators for treatment on cellular and tissue level,Muscle stimulators not used as orthoses,N/A,EMS,Exclusion
 Stimulators for treatment on cellular and tissue level,electrical stimulator,N/A,electrical stimulator,Exclusion
 Stimulators for treatment on cellular and tissue level,nerve stimulator,N/A,nerve stimulator,Exclusion
-"Equipment for movement, strength and balance training",walking pad,N/A,walking pad,Exclusion
+"Equipment for movement, strength and balance training",Assistive products for exercising gait pattern,N/A,walking pad,Exclusion
+"Equipment for movement, strength and balance training",Assistive products for exercising gait pattern,N/A,Treadmill,Exclusion
 Respiration,Inhaled-air pretreatment devices,04 03,Inhaled-air pretreatment devices,Exclusion
 Respiration,Inhalation equipment,04 03,Inhalation equipment,Exclusion
 Respiration,Respirators,04 03,Respirators,Exclusion
